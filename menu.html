@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="navbar">
+        <div class="logo">CraveFood</div>
+        <nav>
+            <ul>
+               <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-icon">☰</div>
+    </div>
+</header>
+<div class="mobile-menu">
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="menu.html">Menu</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+</div>
+<section class="menu-section">
+    <h1 class="section-title" >Restaurant Menu</h1>
+    <table class="menu-table">
+        <th>Category</th>
+        <th>Food Item</th>
+        <th >Price</th>
+        <tr>
+            <td rowspan="4">Starters</td>
+            <td>Chicken 65</td>
+            <td class="price">&#8377; 180</td>
+        </tr>
+        <tr>
+            <td>Gobi Manchurian</td>
+            <td class="price">&#8377; 140</td>
+        </tr>
+        <tr>
+            <td>Paneer Tikka</td>
+            <td class="price">&#8377;190</td>
+        </tr>
+        <tr>
+            <td>French Fries</td>
+            <td class="price">&#8377;120</td>
+        </tr>
+        <tr>
+            <td rowspan="4">Biriyani</td>
+            <td>Chicken Biriyani</td>
+            <td class="price">&#8377;220</td>
+        </tr>
+        <tr>
+            <td>Mutton Biriyani</td>
+            <td class="price">&#8377;280</td>
+        </tr>
+        <tr>
+            <td>Egg Biriyani</td>
+            <td class="price">&#8377;170</td>
+        </tr>
+        <tr>
+            <td>veg biriyani</td>
+            <td class="price">&#8377;160</td>
+        </tr>
+        <tr>
+            <td rowspan="4">Meals</td>
+            <td>Veg Meals</td>
+            <td class="price">&#8377;150</td>
+        </tr>
+        <tr>
+            <td>Chicken Meals</td>
+            <td class="price">&#8377;220</td>
+        </tr>
+        <tr>
+            <td>Fish Meals</td>
+            <td class="price">&#8377;250</td>
+        </tr>
+        <tr>
+            <td>Mini Meals</td>
+            <td class="price">&#8377;120</td>
+        </tr>
+        <tr>
+            <td rowspan="4">Fried Rice</td>
+            <td>Chicken Fried Rice</td>
+            <td class="price">&#8377;190</td>
+        </tr>
+        <tr>
+            <td>Egg Fried Rice</td>
+            <td class="price">&#8377;160</td>
+        </tr>
+        <tr>
+            <td>Veg Fried Rice</td>
+            <td class="price">&#8377;150</td>
+        </tr>
+        <tr>
+            <td>Schezwan Fried Rice</td>
+            <td class="price">&#8377;210</td>
+        </tr>
+        <tr>
+            <td rowspan="4">Drinks</td>
+            <td>Fresh Lime</td>
+            <td class="price">&#8377;60</td>
+        </tr>
+        <tr>
+            <td>Cold Coffee</td>
+            <td class="price">&#8377;120</td>
+        </tr>
+        <tr>
+            <td>Mango Shake</td>
+            <td class="price">&#8377;140</td>
+        </tr>
+        <tr>
+            <td>Mojito</td>
+            <td class="price">&#8377;110</td>
+        </tr>
+        
+        <tr>
+            <td rowspan="4">Dessert</td>
+            <td>Chocolate Brownie</td>
+            <td class="price">&#8377;140</td>
+        </tr>
+        <tr>
+            <td>Falooda</td>
+            <td class="price">&#8377;160</td>
+        </tr>
+        <tr>
+            <td>Gulab Jamun</td>
+            <td class="price">&#8377;90</td>
+        </tr>
+        <tr>
+            <td>Ice Cream</td>
+            <td class="price">&#8377;100</td>
+        </tr>
+<script>
+
+const menuIcon = document.querySelector(".menu-icon");
+const mobileMenu = document.querySelector(".mobile-menu");
+
+menuIcon.addEventListener("click", () => {
+
+    mobileMenu.classList.toggle("show");
+
+    if(mobileMenu.classList.contains("show")){
+        menuIcon.innerHTML = "✖";
+    }
+    else{
+        menuIcon.innerHTML = "☰";
+    }
+
+});
+
+</script>
+</body>
+</html>

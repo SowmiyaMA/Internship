@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+
+    <div class="navbar">
+
+        <div class="logo">CraveFood</div>
+
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-icon">☰</div>
+
+    </div>
+
+</header>
+<div class="mobile-menu">
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="menu.html">Menu</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+</div>
+<section>
+    <h2 class="section-title">About Us</h2>
+    <div class="about-container">
+        <img src="images/chef.webp">
+        <div class="about-text">
+            <h3>Our Story</h3>
+            <p>CraveFood Restaurant started with a passion for delivering quality food and unforgettable dining experiences.</p><br>
+            <h3>Mission</h3>
+            <p>To provide delicious food with excellent customer service.</p><br>
+            <h3>Vision</h3>
+            <p>To become the best modern restaurant in the city.</p>
+        </div>
+    </div>
+</section>
+<footer>
+    <p>© 2026 CraveFood Restaurant</p>
+
+    <div class="social-icons">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">📸</a>
+        <a href="#">▶</a>
+    </div>
+</footer>
+
+<script>
+const menuIcon = document.querySelector(".menu-icon");
+const mobileMenu = document.querySelector(".mobile-menu");
+
+menuIcon.addEventListener("click", () => {
+
+    mobileMenu.classList.toggle("show");
+
+    if(mobileMenu.classList.contains("show"))
+    {
+        menuIcon.innerHTML = "✖";
+    }
+    else
+    {
+        menuIcon.innerHTML = "☰";
+    }
+
+});
+
+</script>
+</body>
+</html>
